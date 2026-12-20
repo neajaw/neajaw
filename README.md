@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Nea Jaw Rakhine 👋
 
-<!--
-**neajaw/neajaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics graduate (BSc, University of Chittagong) and science teacher, now applying to Physics PhD programs for Fall 2027. I use simulation and machine learning to study materials and devices, and I care about one question in particular: does a model still work on data unlike anything it was trained on?
 
-Here are some ideas to get you started:
+📍 Clemson, South Carolina · 📫 neajawrakhine@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Research interests
+Computational materials physics: photovoltaics, superconductors
+Device simulation (SCAPS-1D) and electromagnetic design (antennas, frequency-selective surfaces)
+Machine learning for science, with a focus on honest out-of-distribution evaluation
+Featured projects
+Project	What it shows
+a3bx3-dual-absorber-ml	SCAPS-1D screen of 5,760 lead-free A₃BX₃ dual-absorber solar cells. Finds that band alignment, not band-gap pairing, sets efficiency (best 27.4%), and that ML fails on unseen chemistry (R² −3.0 with all iodides held out).
+sc-tc-generalization	Superconductor Tc prediction on 21,263 materials. XGBoost reaches RMSE 9.77 K on a grouped split, but every model gets negative R² on a held-out chemical family.
+breast-cancer-detection	Ultrasound classifier (EfficientNet-B0, BUSI) with Grad-CAM, a Gradio demo and CI-tested code. Macro ROC-AUC 0.956 on held-out images.
+
+Python · NumPy / pandas / scikit-learn · PyTorch · XGBoost · SHAP · SCAPS-1D · Jupyter / Colab · Git & GitHub Actions
