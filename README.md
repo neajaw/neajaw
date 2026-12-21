@@ -19,12 +19,4 @@ I use simulation and machine learning to study materials and devices, and I care
 | [**sc-tc-generalization**](https://github.com/neajaw/sc-tc-generalization) | Superconductor Tc prediction on 21,263 materials. XGBoost reaches RMSE 9.77 K on a grouped split, but every model gets negative R² on a held-out chemical family. |
 | [**breast-cancer-detection**](https://github.com/neajaw/breast-cancer-detection) | Ultrasound classifier (EfficientNet-B0, BUSI) with Grad-CAM, a Gradio demo and CI-tested code. Macro ROC-AUC 0.956 on held-out images. |
 
-### Publications
-- **Compact FSS bandpass filter**, accepted at the 29th International Conference on Computer and Information Technology (ICCIT)
-- Three antenna design papers under review at international conferences
 
-### Tools
-Python · NumPy / pandas / scikit-learn · PyTorch · XGBoost · SHAP · SCAPS-1D · Jupyter / Colab · Git & GitHub Actions
-
-### Teaching
-Science teacher at Chaaloong Academy, Cox's Bazar (co-founder) and Arakan College (remote); previously at Chittagong Modern High School.
